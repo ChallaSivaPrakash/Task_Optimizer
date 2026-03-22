@@ -1,0 +1,59 @@
+:root {
+  --primary-bg: #f8fafc;    /* 60% - Base */
+  --secondary-color: #1e293b; /* 30% - Headers/Text */
+  --accent-color: #3b82f6;    /* 10% - Action Buttons */
+  --urgent: #ef4444;
+  --success: #10b981;
+}
+
+body {
+  background-color: var(--primary-bg);
+  color: var(--secondary-color);
+  margin: 0;
+}
+
+.App {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+}
+
+.search-bar {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.task-list {
+  padding: 0;
+}
+
+li {
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  transition: transform 0.1s;
+}
+
+li:hover {
+  transform: translateY(-2px);
+}
+
+.delete-btn {
+  background: var(--urgent);
+  padding: 6px 12px;
+  font-size: 0.8rem;
+}
+
+.priority-high { border-left: 5px solid var(--urgent); background: #fef2f2; }
+.priority-normal { border-left: 5px solid var(--success); background: #f0fdf4; }
